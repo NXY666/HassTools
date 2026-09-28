@@ -20,9 +20,10 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
-# 排除org.nxy.hassTools包中的所有类
+# 排除org.nxy.hasstools包中的所有类
 -keep class org.nxy.hasstools.** { *; }
 
+# Location
 -keep class com.amap.api.location.**{*;}
--keep class com.loc.**{*;}
+#-keep class com.amap.api.fence.**{*;}
 -keep class com.autonavi.aps.amapapi.model.**{*;}
